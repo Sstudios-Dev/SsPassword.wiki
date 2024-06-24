@@ -1,5 +1,3 @@
-# Why do I need to enter my Windows password?
-
 SsPassword is an application designed to ensure security and protection of user data when accessing the application. This tool focuses on secure password management and requires the user's Windows password for authentication purposes when logging into the application.
 
 ## Motivation
